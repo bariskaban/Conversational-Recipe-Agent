@@ -4,7 +4,7 @@ A task-oriented spoken dialogue system (TOSDS) that helps users discover recipes
 
 ---
 
-## 👥 Team
+## Team
 
 - **Baris Kaban** - b.kaban@student.vu.nl
 - **Goktug Yildirim** - g.yildirim2@student.vu.nl
@@ -14,7 +14,7 @@ A task-oriented spoken dialogue system (TOSDS) that helps users discover recipes
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [Features](#features)
@@ -28,7 +28,7 @@ A task-oriented spoken dialogue system (TOSDS) that helps users discover recipes
 
 ---
 
-## 🎯 Overview
+## Overview
 
 This project implements a conversational agent capable of recommending recipes based on user preferences expressed through natural language. Unlike open-domain chatbots, our system operates as a task-oriented dialogue system with explicit intent recognition, slot filling, and dialogue state tracking.
 
@@ -42,7 +42,7 @@ This project implements a conversational agent capable of recommending recipes b
 
 ---
 
-## ✨ Features
+## Features
 
 ### Core Functionality
 
@@ -64,7 +64,7 @@ This project implements a conversational agent capable of recommending recipes b
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 ### Conversational Flow
 
@@ -93,7 +93,7 @@ System Response (Speech + Visual)
 
 ---
 
-## 📊 NLU Performance
+## NLU Performance
 
 ### Intent Classification
 
@@ -132,7 +132,7 @@ The trained model is available at:
 
 ---
 
-## 💬 Usage Examples
+## Usage Examples
 
 ### Basic Interaction
 
@@ -183,7 +183,7 @@ Agent: [Displays detailed recipe information]
 
 ---
 
-## 🚀 Installation & Setup
+## Installation & Setup
 
 ### Prerequisites
 
@@ -223,7 +223,7 @@ python run-eis.py --use-nlu --use-whisper
 
 ---
 
-## 📈 User Study Results
+## User Study Results
 
 ### Study Setup
 
@@ -239,11 +239,11 @@ python run-eis.py --use-nlu --use-whisper
 - Response latency: Within acceptable conversational bounds
 
 **Qualitative Insights**
-- ✅ Intuitive dialogue flow
-- ✅ Clear exclusion feedback
-- ✅ Effective restart functionality
-- ⚠️ Some utterances require precise phrasing
-- ⚠️ Complex constraint combinations may benefit from additional clarification prompts
+- Intuitive dialogue flow
+- Clear exclusion feedback
+- Effective restart functionality
+- Some utterances require precise phrasing
+- Complex constraint combinations may benefit from additional clarification prompts
 
 ### Sample Interactions from Study
 
@@ -255,7 +255,7 @@ User: "No garlic."
 User: "Recommend me something."
 User: "Yes."
 ```
-✅ All constraints correctly applied and recommendations updated
+All constraints correctly applied and recommendations updated
 
 #### Demo Run 2: Constraint Changes & Restart
 ```
@@ -265,11 +265,11 @@ User: "I want garlic."
 User: "Remove garlic."
 User: "Restart."
 ```
-✅ Sequential constraints handled correctly, removal and restart successful
+Sequential constraints handled correctly, removal and restart successful
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 ### Technical Enhancements
 
@@ -294,26 +294,20 @@ User: "Restart."
 
 ---
 
-## 🎓 Project Context
+## Project Context
 
 This project was developed as part of a conversational agents course, demonstrating the application of task-oriented dialogue systems in a practical domain. The system showcases the integration of modern NLU techniques (BERT), structured dialogue management (MARBEL), and knowledge representation (Prolog) in a cohesive conversational interface.
 
 ---
 
-## 📝 License 
+## License 
 
 This project is distributed for **educational and research purposes**.
 
-All rights reserved by the authors. See [LICENSE](LICENSE) for details.
+See [LICENSE](LICENSE) for details.
 
 ---
 
-## 🙏 Acknowledgments
-
-Special thanks to the course instructors and peer reviewers who participated in the pilot user study and provided valuable feedback.
-
----
-
-## 📧 Contact
+## Contact
 
 For questions or collaboration opportunities, please contact any team member via the email addresses listed above.
